@@ -67,7 +67,7 @@ A multi-tenant platform that replaces a stale "Ready" in a spreadsheet with evid
 
 <a href="https://github.com/kleamehmeti/PawKAI"><img src="assets/slot-pawkai.svg" width="100%" alt="PawKAI, veterinary clinic console app: the abstract class Pet branches to Dog, Cat and Rabbit. Pet and Dog are built by me, Cat and Rabbit by teammates."></a>
 
-**[PawKAI](https://github.com/kleamehmeti/PawKAI)** · in progress, team of three with [Ilari Xhoxha](https://github.com/ilarixhoxha) and [Adelajda Muzhaqi](https://github.com/adelajda-muzhaqi)
+**[PawKAI](https://github.com/kleamehmeti/PawKAI)** · in progress
 
 A console program for a vet clinic's staff. It registers owners and pets, records visits, lists who is due for a check-up and adds up each owner's bill.
 
